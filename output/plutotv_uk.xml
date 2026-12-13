@@ -13524,6 +13524,11 @@ to find the spirits that refuse to leave this famous location.</desc>
         <desc>Lauren Coughlin and Andrew Novak joined forces to win the mixed team event at 28-under.</desc>
         <icon src="https://images.pluto.tv/series/6b051a685c442a5ee09cb8a7/tile_1795508562271.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
+    <programme channel="66d885aef0f17500084b6750" start="20261213211000 +0000" stop="20261213233000 +0000">
+        <title>1999 JCPenney Classic - Final Round</title>
+        <desc>In the final edition of the event, John Daly and Laura Davies defeated Paul Azinger and Se Ri Pak.</desc>
+        <icon src="https://images.pluto.tv/series/6925b805843d41d2498b3223/tile_1764749489378.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
     <programme channel="66ed3e9d5e4a6e0008b346e0" start="20261213140000 +0000" stop="20261213143000 +0000">
         <title>UFC</title>
         <desc>24/7 UFC action. Celebrate the greatest fights, best athletes, and biggest moments from the world's premier MMA organization.</desc>
@@ -13582,6 +13587,11 @@ to find the spirits that refuse to leave this famous location.</desc>
     <programme channel="66f137cb483d460008ece053" start="20261213171500 +0000" stop="20261213200800 +0000">
         <title>Rugby World Cup 2023</title>
         <desc>Watch the Full Match Replay from Japan vs Samoa at the 2023 Rugby World Cup.</desc>
+        <icon src="https://images.pluto.tv/series/6888f1638eef10068f2d7f2c/tile_1753805157172.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="66f137cb483d460008ece053" start="20261213200800 +0000" stop="20261213230200 +0000">
+        <title>Rugby World Cup 2023</title>
+        <desc>The latest action from the Rugby World Cup.</desc>
         <icon src="https://images.pluto.tv/series/6888f1638eef10068f2d7f2c/tile_1753805157172.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
     <programme channel="66fd37885049580008d295b6" start="20261213123500 +0000" stop="20261213150000 +0000">
