@@ -19197,6 +19197,11 @@ debris: asteroids and comets.</desc>
         <desc>Romance and suspense ensue in Paris as a woman is pursued by several men who want a fortune her murdered husband had stolen. Whom can she trust?</desc>
         <icon src="https://images.pluto.tv/series/61713904178213001ad8a8fe/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
+    <programme channel="5c5c31f2f21b553c1f673fb0" start="20261217182250 +0000" stop="20261217202650 +0000">
+        <title>Jabberwocky</title>
+        <desc>A young peasant, with no interest in adventure or fortune, is mistaken as the kingdom's only hope when a horrible monster threatens the countryside.</desc>
+        <icon src="https://images.pluto.tv/series/646493ec91275e001aa80155/tile_1785536283085.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
     <programme channel="5d4bdb635ce813b38639e6a3" start="20261217133553 +0000" stop="20261217143153 +0000">
         <title>The Young Riders</title>
         <desc>Hickok visits his sister in Kansas and finds himself in the middle of the slavery abolitionist movement.</desc>
@@ -32078,6 +32083,11 @@ death.</desc>
         <desc>An angel is sent from Heaven to help a desperately frustrated businessman by showing him what life would have been like if he had never existed.</desc>
         <icon src="https://images.pluto.tv/series/6399fa1ce21bf90013bd1821/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
+    <programme channel="63808f6ab313900007c5b1fa" start="20261218025757 +0000" stop="20261218052757 +0000">
+        <title>It's A Wonderful Life</title>
+        <desc>An angel is sent from Heaven to help a desperately frustrated businessman by showing him what life would have been like if he had never existed.</desc>
+        <icon src="https://images.pluto.tv/series/6399fa1ce21bf90013bd1821/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
     <programme channel="63fe2ec4dff38e000835f786" start="20261217213200 +0000" stop="20261217222300 +0000">
         <title>Rookie Blue: Letting Go</title>
         <desc>When Nick’s estranged older brother emerges with new information on someone from their tragic past, Nick goes off the grid to track the man down. But Juliet is hot on his heels, and Nick is forced to let her into the secrets of his past.</desc>
@@ -35725,6 +35735,11 @@ planets</desc>
         <desc>The programming for this time slot has yet to be determined and is being confirmed by the broadcast channel.</desc>
         <icon src="https://images.pluto.tv/series/69ca438c615bba1ee0cef08f/tile_1774863245136.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
+    <programme channel="698a040b48d98175cb870fc5" start="20261218030000 +0000" stop="20261218070000 +0000">
+        <title>To Be Announced</title>
+        <desc>The programming for this time slot has yet to be determined and is being confirmed by the broadcast channel.</desc>
+        <icon src="https://images.pluto.tv/series/69ca438c615bba1ee0cef08f/tile_1774863245136.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
     <programme channel="69d51f98fcb9bf5e303ca0c1" start="20261217212413 +0000" stop="20261217221739 +0000">
         <title>Dinner Date</title>
         <desc>In today's show Charlie from London is going to be given five menus each put together by a potential blind date.</desc>
@@ -37115,7 +37130,17 @@ planets</desc>
         <desc>Two time WPT champion Freddy Deeb returns to the bright lights of the World Poker Tour final table in search of an elusive third win and yet another million dollar payday.</desc>
         <icon src="https://images.pluto.tv/series/5b1904f1c65a06426375ff92/tile_1796765117095.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="5ad8d796e738977e2c31094a" start="20261218020458 +0000" stop="20261218060000 +0000">
+    <programme channel="5ad8d796e738977e2c31094a" start="20261218020458 +0000" stop="20261218025658 +0000">
+        <title>World Poker Tour: WPT Festa al Lago - Part 2</title>
+        <desc>High stakes tournament poker can be a cruel game and this episode of the WPT demonstrates just how fickle Lady Luck can be.</desc>
+        <icon src="https://images.pluto.tv/series/5b1904f1c65a06426375ff92/tile_1796765117095.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="5ad8d796e738977e2c31094a" start="20261218025658 +0000" stop="20261218034858 +0000">
+        <title>World Poker Tour: WPT Foxwoods World Poker Finals - Part 1</title>
+        <desc>Madman Soheil Shamseddin returns to the WPT arena crazier than ever and ready to gamble his way to a WPT title.</desc>
+        <icon src="https://images.pluto.tv/series/5b1904f1c65a06426375ff92/tile_1796765117095.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="5ad8d796e738977e2c31094a" start="20261218034858 +0000" stop="20261218060000 +0000">
         <title>World Poker Tour</title>
         <desc>no info available</desc>
         <icon src="https://images.pluto.tv/channels/5ad8d796e738977e2c31094a/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
@@ -37135,7 +37160,12 @@ planets</desc>
         <desc>Clint Ramsey has to flee after his wife is murdered by psycho cop Harry Sledge. While travelling, Clint gets sexually harassed on all sides by various voluptuous nymphomaniacs, and it all ends in a literally explosive climax.</desc>
         <icon src="https://images.pluto.tv/series/65aa51fb5884b400134e49ae/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="5c5c31f2f21b553c1f673fb0" start="20261218025324 +0000" stop="20261218060000 +0000">
+    <programme channel="5c5c31f2f21b553c1f673fb0" start="20261218025324 +0000" stop="20261218043526 +0000">
+        <title>Can You Keep It Up for A Week?</title>
+        <desc>Annette promises to marry her boyfriend on the condition he keeps his hands off other women and holds down a proper job for seven days. If he fails, he has to march up to Buckingham Palace stark-naked!</desc>
+        <icon src="https://images.pluto.tv/series/6752a7f8882f6d0013c78ea8/tile_1778873407122.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="5c5c31f2f21b553c1f673fb0" start="20261218043526 +0000" stop="20261218060000 +0000">
         <title>Pluto TV Cult Films</title>
         <desc>no info available</desc>
         <icon src="https://images.pluto.tv/channels/5c5c31f2f21b553c1f673fb0/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
@@ -37165,7 +37195,12 @@ planets</desc>
         <desc>A rookie cop is assigned to the 118 Precinct in the same district where he grew up. The Precinct Captain starts receiving letters about two unsolved murders that happened many years ago in the housing projects when the rookie cop was just a kid.</desc>
         <icon src="https://images.pluto.tv/series/5e0db06f47885fb745bbd81e/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="5dbfedccc563080009b60f4a" start="20261218024037 +0000" stop="20261218060000 +0000">
+    <programme channel="5dbfedccc563080009b60f4a" start="20261218024037 +0000" stop="20261218044337 +0000">
+        <title>Street Kings</title>
+        <desc>When evidence implicates a veteran LAPD cop in the execution of a fellow officer, he is forced to go up against the cop culture he's been a part of his entire career.</desc>
+        <icon src="https://images.pluto.tv/series/607fecdc918e16001a51fd11/tile_1778256002463.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="5dbfedccc563080009b60f4a" start="20261218044337 +0000" stop="20261218060000 +0000">
         <title>Pluto TV Thrillers</title>
         <desc>no info available</desc>
         <icon src="https://images.pluto.tv/channels/5dbfedccc563080009b60f4a/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
@@ -37175,7 +37210,12 @@ planets</desc>
         <desc>It is the last, great war. Out of the wreckage of a troop transport, five soldiers find themselves stranded on the dark side of the moon. Cut off and behind enemy lines, they start a dangerous journey back to their home territory.</desc>
         <icon src="https://images.pluto.tv/series/638498ebbf094b00136bd0df/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="5dc02a44a9518600094273ac" start="20261218022449 +0000" stop="20261218060000 +0000">
+    <programme channel="5dc02a44a9518600094273ac" start="20261218022449 +0000" stop="20261218041549 +0000">
+        <title>Level 16</title>
+        <desc>16-year old Vivien is trapped in The Vestalis Academy, a prison-like boarding school. Reunited with Sophia who previously betrayed her, they embark on the horrifying truth behind their imprisonment.</desc>
+        <icon src="https://images.pluto.tv/series/62b17376cb032400135166cb/tile_1787331253835.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="5dc02a44a9518600094273ac" start="20261218041549 +0000" stop="20261218060000 +0000">
         <title>Pluto TV Sci-Fi</title>
         <desc>no info available</desc>
         <icon src="https://images.pluto.tv/channels/5dc02a44a9518600094273ac/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
@@ -37195,7 +37235,12 @@ planets</desc>
         <desc>When a family moves from the city to a centuries-old house in rural Georgia, they are terrorized by malicious spirits seeking revenge.</desc>
         <icon src="https://images.pluto.tv/series/66d1a4ced4046000135a5674/tile_1766165761235.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="612cda102f5f18000705e0bf" start="20261218023459 +0000" stop="20261218060000 +0000">
+    <programme channel="612cda102f5f18000705e0bf" start="20261218023459 +0000" stop="20261218044637 +0000">
+        <title>The Theatre Bizarre</title>
+        <desc>A modern horror omnibus inspired by the over-the-top shocks of Paris' early 20th century 'Theatre du Grand Guignol'. Enola Penny sneaks into an abandoned theater and witnesses six bizarre tales.</desc>
+        <icon src="https://images.pluto.tv/series/69f1b4e3cc7c5ceb201b86c3/tile_1777448164291.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="612cda102f5f18000705e0bf" start="20261218044637 +0000" stop="20261218060000 +0000">
         <title>Pluto TV Horror</title>
         <desc>no info available</desc>
         <icon src="https://images.pluto.tv/channels/612cda102f5f18000705e0bf/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
@@ -37225,7 +37270,12 @@ planets</desc>
         <desc>Based on the novel by Kingsley Amis. A newly hired professor manoeuvres his way through assorted misadventures.</desc>
         <icon src="https://images.pluto.tv/series/69ceaf502a202dc93bd3d94b/tile_1796717620352.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="65031534d545e9000881ed10" start="20261218025400 +0000" stop="20261218060000 +0000">
+    <programme channel="65031534d545e9000881ed10" start="20261218025400 +0000" stop="20261218050300 +0000">
+        <title>Oliver Twist</title>
+        <desc>David Lean's version of the Dickens classic about a 19th-century London waif and his adventures with young pickpockets.</desc>
+        <icon src="https://images.pluto.tv/series/6b16bcdd5c442a5ee06a2d5f/tile_1796652342131.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="65031534d545e9000881ed10" start="20261218050300 +0000" stop="20261218060000 +0000">
         <title>British Screen Classics</title>
         <desc>no info available</desc>
         <icon src="https://images.pluto.tv/channels/65031534d545e9000881ed10/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
@@ -37245,7 +37295,12 @@ planets</desc>
         <desc>Identical-twin sisters (Delia Sheppard) have little else in common, except one's weird lover wants to kill the other.</desc>
         <icon src="https://images.pluto.tv/series/68dd1229393a03f3e3ad6f88/tile_1766790466414.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="65a7ab137bdc8d0008487dfb" start="20261218025706 +0000" stop="20261218060000 +0000">
+    <programme channel="65a7ab137bdc8d0008487dfb" start="20261218025706 +0000" stop="20261218041928 +0000">
+        <title>The Love Garden</title>
+        <desc>A journalist becomes entangled in a passionate love triangle after falling for his neighbor, who is already in a relationship with another woman.</desc>
+        <icon src="https://images.pluto.tv/series/684837a5793797dca13134cf/tile_1789079262586.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="65a7ab137bdc8d0008487dfb" start="20261218041928 +0000" stop="20261218060000 +0000">
         <title>Pluto TV Erotica</title>
         <desc>no info available</desc>
         <icon src="https://images.pluto.tv/channels/65a7ab137bdc8d0008487dfb/featuredImage_1757667205000.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
@@ -37255,7 +37310,12 @@ planets</desc>
         <desc>The IBO flyweight championship is on the line in London, asMegan Redstall (8-0-1) collides with Lauryne Brankaer (8-0-2) in a fantastic Top Tier main event.</desc>
         <icon src="https://images.pluto.tv/series/65d326ea6ef49d00139419d4/tile_1789510580938.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="65b14aae0cb1a100087a216e" start="20261218022300 +0000" stop="20261218060000 +0000">
+    <programme channel="65b14aae0cb1a100087a216e" start="20261218022300 +0000" stop="20261218035500 +0000">
+        <title>Boxing</title>
+        <desc>WBC World Lightweight title bout. From Nov. 7, 2020 at the Seminole Hard Rock Hotel and Casino in Hollywood, Fla.</desc>
+        <icon src="https://images.pluto.tv/series/65d326e56ef49d0013941387/tile_1791054985750.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="65b14aae0cb1a100087a216e" start="20261218035500 +0000" stop="20261218060000 +0000">
         <title>DAZN Ringside</title>
         <desc>no info available</desc>
         <icon src="https://images.pluto.tv/channels/65b14aae0cb1a100087a216e/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
@@ -37265,7 +37325,17 @@ planets</desc>
         <desc>tbc</desc>
         <icon src="https://images.pluto.tv/series/68c3c74374f43c4c1ff57c78/tile_1757661224043.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="6627621d56fc840008e47c90" start="20261218020527 +0000" stop="20261218060000 +0000">
+    <programme channel="6627621d56fc840008e47c90" start="20261218020527 +0000" stop="20261218023527 +0000">
+        <title>Tennis Channel</title>
+        <desc>tbc</desc>
+        <icon src="https://images.pluto.tv/series/68c3c74374f43c4c1ff57c78/tile_1757661224043.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="6627621d56fc840008e47c90" start="20261218023527 +0000" stop="20261218030527 +0000">
+        <title>Tennis Channel</title>
+        <desc>tbc</desc>
+        <icon src="https://images.pluto.tv/series/68c3c74374f43c4c1ff57c78/tile_1757661224043.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="6627621d56fc840008e47c90" start="20261218030527 +0000" stop="20261218060000 +0000">
         <title>Tennis Channel</title>
         <desc>no info available</desc>
         <icon src="https://images.pluto.tv/channels/6627621d56fc840008e47c90/featuredImage_1756973182434.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
@@ -37285,7 +37355,17 @@ planets</desc>
         <desc>24/7 UFC action. Celebrate the greatest fights, best athletes, and biggest moments from the world's premier MMA organization.</desc>
         <icon src="https://images.pluto.tv/series/67a0a339c070cf00083c4f3b/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="66ed3e9d5e4a6e0008b346e0" start="20261218023000 +0000" stop="20261218060000 +0000">
+    <programme channel="66ed3e9d5e4a6e0008b346e0" start="20261218023000 +0000" stop="20261218030000 +0000">
+        <title>UFC</title>
+        <desc>24/7 UFC action. Celebrate the greatest fights, best athletes, and biggest moments from the world's premier MMA organization.</desc>
+        <icon src="https://images.pluto.tv/series/67a0a339c070cf00083c4f3b/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="66ed3e9d5e4a6e0008b346e0" start="20261218030000 +0000" stop="20261218033000 +0000">
+        <title>UFC</title>
+        <desc>24/7 UFC action. Celebrate the greatest fights, best athletes, and biggest moments from the world's premier MMA organization.</desc>
+        <icon src="https://images.pluto.tv/series/67a0a339c070cf00083c4f3b/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="66ed3e9d5e4a6e0008b346e0" start="20261218033000 +0000" stop="20261218060000 +0000">
         <title>UFC</title>
         <desc>no info available</desc>
         <icon src="https://images.pluto.tv/channels/66ed3e9d5e4a6e0008b346e0/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
@@ -37295,7 +37375,12 @@ planets</desc>
         <desc>Ashleigh Wilmot and Jodie Ounsley sit down with gladiator, fitness model and online transformation coach Ella Mae.</desc>
         <icon src="https://images.pluto.tv/series/6888f1628eef10068f2d7e5f/tile_1753805158342.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="66f137cb483d460008ece053" start="20261218022500 +0000" stop="20261218060000 +0000">
+    <programme channel="66f137cb483d460008ece053" start="20261218022500 +0000" stop="20261218033500 +0000">
+        <title>Stronger Than You Think</title>
+        <desc>Presenters Ashleigh Wilmot and Jodie Ounsley are joined by trailblazer Gill Burns as she discusses representing England, winning the Rugby World Cup and facing challenges trying to play the game she loves.</desc>
+        <icon src="https://images.pluto.tv/series/6888f1628eef10068f2d7e5f/tile_1753805158342.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="66f137cb483d460008ece053" start="20261218033500 +0000" stop="20261218060000 +0000">
         <title>Rugby Pass TV</title>
         <desc>no info available</desc>
         <icon src="https://images.pluto.tv/channels/66f137cb483d460008ece053/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
@@ -37315,7 +37400,22 @@ planets</desc>
         <desc>Richie Burnett reflects on winning the BDO World Championship and shares some unforgettable tales.</desc>
         <icon src="https://images.pluto.tv/series/67e2e1d9e8cf62654291f225/tile_1757661352499.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="67063e78b2ffb10008195d08" start="20261218022000 +0000" stop="20261218060000 +0000">
+    <programme channel="67063e78b2ffb10008195d08" start="20261218022000 +0000" stop="20261218024000 +0000">
+        <title>Tungsten Talk</title>
+        <desc>Berry recalls his battle with dartitis at the 2017 Grand Slam and the journey that helped him overcome it.</desc>
+        <icon src="https://images.pluto.tv/series/67e2e1d9e8cf62654291f225/tile_1757661352499.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="67063e78b2ffb10008195d08" start="20261218024000 +0000" stop="20261218030000 +0000">
+        <title>MODUS Super Series: Best Checkouts</title>
+        <desc>S1 E1 Relive the greatest checkouts from the MODUS Super Series, featuring stunning finishes and winning moments.</desc>
+        <icon src="https://images.pluto.tv/series/6a8361faef1ef9477912f669/tile_1787761459801.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="67063e78b2ffb10008195d08" start="20261218030000 +0000" stop="20261218032000 +0000">
+        <title>MODUS Super Series: Best Checkouts</title>
+        <desc>S1 E1 Relive the greatest checkouts from the MODUS Super Series, featuring stunning finishes and winning moments.</desc>
+        <icon src="https://images.pluto.tv/series/6a8361faef1ef9477912f669/tile_1787761459801.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="67063e78b2ffb10008195d08" start="20261218032000 +0000" stop="20261218060000 +0000">
         <title>MODUS Super Series Darts</title>
         <desc>no info available</desc>
         <icon src="https://images.pluto.tv/channels/67063e78b2ffb10008195d08/featuredImage_1796033686127.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
@@ -37325,7 +37425,12 @@ planets</desc>
         <desc>James Bond began with real life spy and anxious bridegroom, Ian Fleming. But it would take a bumpy road to bring this spy story to the screen. An unlikely team finds an unknown Scottish actor and faces down a troubled production to change cinema forever.</desc>
         <icon src="https://images.pluto.tv/series/68e91e08393a03f3e33dcbac/tile_1786732562534.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="686fc8fe1889b4ad04604704" start="20261218023222 +0000" stop="20261218060000 +0000">
+    <programme channel="686fc8fe1889b4ad04604704" start="20261218023222 +0000" stop="20261218032423 +0000">
+        <title>Icons Unearthed: James Bond</title>
+        <desc>Despite their wild success the cracks begin to show. With the departure of their star, Cubby Broccoli and Harry Saltzman must find a new actor to play the super-spy, adding tension to a strained relationship. How disastrous can their new choice be?</desc>
+        <icon src="https://images.pluto.tv/series/68e91e08393a03f3e33dcbac/tile_1786732562534.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="686fc8fe1889b4ad04604704" start="20261218032423 +0000" stop="20261218060000 +0000">
         <title>Icons Unearthed+</title>
         <desc>no info available</desc>
         <icon src="https://images.pluto.tv/channels/686fc8fe1889b4ad04604704/featuredImage_1759777262102.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
@@ -37355,7 +37460,17 @@ planets</desc>
         <desc>Relive the highlights of the FIA World Rally Championship, with summaries and analysis of the various stages of the competition.</desc>
         <icon src="https://images.pluto.tv/series/69a6ce9a4b1996b7d1334f3b/tile_1786983238443.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="696e024a7e92438c27a425a8" start="20261218021300 +0000" stop="20261218060000 +0000">
+    <programme channel="696e024a7e92438c27a425a8" start="20261218021300 +0000" stop="20261218024700 +0000">
+        <title>WRC: More Than Machine</title>
+        <desc>We join the M-Sport team during the 2024 season's third round in Kenya. Adrien Fourmaux strives to make it back onto the podium, while Gregoire Munster aims to match his pace.</desc>
+        <icon src="https://images.pluto.tv/series/69a6ce9b4b1996b7d1334f82/tile_1772539547903.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="696e024a7e92438c27a425a8" start="20261218024700 +0000" stop="20261218031900 +0000">
+        <title>WRC: More Than Machine</title>
+        <desc>We join the team for round four in Croatia. Adrien Fourmaux returns to the rally he crashed out on in WRC2, while Gregoire Munster puts his trust in the team's weather forecaster.</desc>
+        <icon src="https://images.pluto.tv/series/69a6ce9b4b1996b7d1334f82/tile_1772539547903.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="696e024a7e92438c27a425a8" start="20261218031900 +0000" stop="20261218060000 +0000">
         <title>Rally TV</title>
         <desc>no info available</desc>
         <icon src="https://images.pluto.tv/channels/696e024a7e92438c27a425a8/featuredImage_1770892518087.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
@@ -37365,7 +37480,17 @@ planets</desc>
         <desc>Join one of the biggest stars in football, Peter Crouch, Capitol Breakfasts one and only Christopher Stark and..</desc>
         <icon src="https://images.pluto.tv/series/6a195f49cdfd39da916cff41/tile_1780047690739.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="69b91797611b4a9fce103037" start="20261218023000 +0000" stop="20261218060000 +0000">
+    <programme channel="69b91797611b4a9fce103037" start="20261218023000 +0000" stop="20261218030000 +0000">
+        <title>That Peter Crouch Podcast</title>
+        <desc>Join one of the biggest stars in football, Peter Crouch, Capitol Breakfasts one and only Christopher Stark and..</desc>
+        <icon src="https://images.pluto.tv/series/6a195f49cdfd39da916cff41/tile_1780047690739.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="69b91797611b4a9fce103037" start="20261218030000 +0000" stop="20261218033000 +0000">
+        <title>That Peter Crouch Podcast</title>
+        <desc>Join one of the biggest stars in football, Peter Crouch, Capitol Breakfasts one and only Christopher Stark and..</desc>
+        <icon src="https://images.pluto.tv/series/6a195f49cdfd39da916cff41/tile_1780047690739.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="69b91797611b4a9fce103037" start="20261218033000 +0000" stop="20261218060000 +0000">
         <title>That Peter Crouch Podcast</title>
         <desc>no info available</desc>
         <icon src="https://images.pluto.tv/channels/69b91797611b4a9fce103037/featuredImage_1776258946102.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
@@ -37385,7 +37510,12 @@ planets</desc>
         <desc>Almanzo's pride leads to the dissolution of the engagement; Eliza Jane develops a plan to reunite her brother and Laura.</desc>
         <icon src="https://images.pluto.tv/series/6adb7ec1a586c4b3c9e9fd74/tile_1792769730842.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="6a9a8f1390639e3b19f85966" start="20261218021000 +0000" stop="20261218060000 +0000">
+    <programme channel="6a9a8f1390639e3b19f85966" start="20261218021000 +0000" stop="20261218030500 +0000">
+        <title>Little House on the Prairie</title>
+        <desc>Toughs thwart Jonathan and Andy's attempts to start a freight line in Sleepy Eye.</desc>
+        <icon src="https://images.pluto.tv/series/6adb7ec1a586c4b3c9e9fd74/tile_1792769730842.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="6a9a8f1390639e3b19f85966" start="20261218030500 +0000" stop="20261218060000 +0000">
         <title>Little House on the Prairie</title>
         <desc>no info available</desc>
         <icon src="https://images.pluto.tv/channels/6a9a8f1390639e3b19f85966/featuredImage_1791897793475.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
@@ -37395,7 +37525,17 @@ planets</desc>
         <desc>Experience 24/7 investigations into the unexplained and unbelievable: documented hauntings, spooky true crime and mysteries that defy reality.</desc>
         <icon src="https://images.pluto.tv/series/6afffd0624de1ac930725ed6/tile_1795161383432.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="6afd830aaae217e856e84643" start="20261218022814 +0000" stop="20261218060000 +0000">
+    <programme channel="6afd830aaae217e856e84643" start="20261218022814 +0000" stop="20261218025814 +0000">
+        <title>Paranormal Chronicles</title>
+        <desc>Experience 24/7 investigations into the unexplained and unbelievable: documented hauntings, spooky true crime and mysteries that defy reality.</desc>
+        <icon src="https://images.pluto.tv/series/6afffd0624de1ac930725ed6/tile_1795161383432.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="6afd830aaae217e856e84643" start="20261218025814 +0000" stop="20261218032814 +0000">
+        <title>Paranormal Chronicles</title>
+        <desc>Experience 24/7 investigations into the unexplained and unbelievable: documented hauntings, spooky true crime and mysteries that defy reality.</desc>
+        <icon src="https://images.pluto.tv/series/6afffd0624de1ac930725ed6/tile_1795161383432.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="6afd830aaae217e856e84643" start="20261218032814 +0000" stop="20261218060000 +0000">
         <title>Paranormal Chronicles</title>
         <desc>no info available</desc>
         <icon src="https://images.pluto.tv/channels/6afd830aaae217e856e84643/featuredImage_1795161315703.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
@@ -37880,7 +38020,12 @@ planets</desc>
         <desc>These deadly women were consumed by obsessions that overtook their minds and their lives. These women all had a fatal fixation.</desc>
         <icon src="https://images.pluto.tv/series/5c057a9803af45c306ac8d3d/tile_1790724608465.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="5ca1df0d50be2571e393ad31" start="20261218025100 +0000" stop="20261218060000 +0000">
+    <programme channel="5ca1df0d50be2571e393ad31" start="20261218025100 +0000" stop="20261218034500 +0000">
+        <title>Deadly Women</title>
+        <desc>Revenge is one of the oldest motives for murder, but these cases are much more than an “eye for an eye.”</desc>
+        <icon src="https://images.pluto.tv/series/5c057a9803af45c306ac8d3d/tile_1790724608465.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="5ca1df0d50be2571e393ad31" start="20261218034500 +0000" stop="20261218060000 +0000">
         <title>Deadly Women</title>
         <desc>no info available</desc>
         <icon src="https://images.pluto.tv/channels/5ca1df0d50be2571e393ad31/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
@@ -37890,7 +38035,12 @@ planets</desc>
         <desc>In June of 1997, a crime wave swept Iowa like a tornado.  It left a trail of robbery, kidnapping, and murder in its wake, and then it moved on.  No one knew where.</desc>
         <icon src="https://images.pluto.tv/series/5b1904f2c65a06426375ffca/tile_1796423792383.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="5cb6f6f9a461406ffe4022cf" start="20261218024045 +0000" stop="20261218060000 +0000">
+    <programme channel="5cb6f6f9a461406ffe4022cf" start="20261218024045 +0000" stop="20261218034245 +0000">
+        <title>The FBI Files: Millionaire Murder</title>
+        <desc>A businessman went to Florida to make one last deal before he retired-he never returned home to his millions. Authorities examined who was closest to him and who stood to gain from his disappearance. But this time conventional rules didn't apply.</desc>
+        <icon src="https://images.pluto.tv/series/5b1904f2c65a06426375ffca/tile_1796423792383.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="5cb6f6f9a461406ffe4022cf" start="20261218034245 +0000" stop="20261218060000 +0000">
         <title>FBI Files</title>
         <desc>no info available</desc>
         <icon src="https://images.pluto.tv/channels/5cb6f6f9a461406ffe4022cf/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
@@ -37900,7 +38050,12 @@ planets</desc>
         <desc>A mother and her two children were found in their house brutally bashed to death.</desc>
         <icon src="https://images.pluto.tv/series/5dc98dcfa2a37aae296eafc0/tile_1796858020364.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="5d767790d0438aceb41d03ae" start="20261218023705 +0000" stop="20261218060000 +0000">
+    <programme channel="5d767790d0438aceb41d03ae" start="20261218023705 +0000" stop="20261218033005 +0000">
+        <title>Forensic Investigators: Jane Doe</title>
+        <desc>A young woman's dead body is found wrapped in plastic. Unidentified for several months, she became known as Jane Doe. Who was she? Who wanted her dead?</desc>
+        <icon src="https://images.pluto.tv/series/5dc98dcfa2a37aae296eafc0/tile_1796858020364.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="5d767790d0438aceb41d03ae" start="20261218033005 +0000" stop="20261218060000 +0000">
         <title>Pluto TV Crime</title>
         <desc>no info available</desc>
         <icon src="https://images.pluto.tv/channels/5d767790d0438aceb41d03ae/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
@@ -37910,7 +38065,17 @@ planets</desc>
         <desc>In this story of neighbourhood social angst, Bob is having a complex burglar alarm installed by Graham, a sad, lonely man whose confidence is lifted immeasurably by this rare sale to Bob.</desc>
         <icon src="https://images.pluto.tv/series/5b19051ec65a064263761fb0/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="612f761008a9e50007984ba0" start="20261218021904 +0000" stop="20261218060000 +0000">
+    <programme channel="612f761008a9e50007984ba0" start="20261218021904 +0000" stop="20261218024404 +0000">
+        <title>Bob and Margaret: Bob Gets Wired</title>
+        <desc>When Margaret forgets to pay for some sprinkles at the local cake shop, she is hauled in as a shoplifter.</desc>
+        <icon src="https://images.pluto.tv/series/5b19051ec65a064263761fb0/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="612f761008a9e50007984ba0" start="20261218024404 +0000" stop="20261218030904 +0000">
+        <title>Bob and Margaret: No Trouble</title>
+        <desc>This charming, witty animated series focuses on the ordinary lives of a middle class dentist and his foot doctor wife. Together, they tackle traumas as being burgled, going on a holiday and deciding whether or not having a child will ruin their lives.</desc>
+        <icon src="https://images.pluto.tv/series/5b19051ec65a064263761fb0/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="612f761008a9e50007984ba0" start="20261218030904 +0000" stop="20261218060000 +0000">
         <title>Pluto TV Animation</title>
         <desc>no info available</desc>
         <icon src="https://images.pluto.tv/channels/612f761008a9e50007984ba0/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
@@ -37920,7 +38085,12 @@ planets</desc>
         <desc>A young woman's journey to a new life comes to a savage end in a roadside motel.</desc>
         <icon src="https://images.pluto.tv/series/617ab4eb829284001a95c1ad/tile_1790722089913.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="615af74dfe3d8e0007524511" start="20261218021700 +0000" stop="20261218060000 +0000">
+    <programme channel="615af74dfe3d8e0007524511" start="20261218021700 +0000" stop="20261218030900 +0000">
+        <title>On the Case: Kidnapped on the 4th of July</title>
+        <desc>When a young woman's pizza delivery car is found abandoned in the middle of the desolate stretch of road, a twenty three year mystery begins.</desc>
+        <icon src="https://images.pluto.tv/series/617ab4eb829284001a95c1ad/tile_1790722089913.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="615af74dfe3d8e0007524511" start="20261218030900 +0000" stop="20261218060000 +0000">
         <title>On The Case</title>
         <desc>no info available</desc>
         <icon src="https://images.pluto.tv/channels/615af74dfe3d8e0007524511/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
@@ -37930,7 +38100,12 @@ planets</desc>
         <desc>In the 1980s, Kansas City was gripped by terror as young men began to vanish without trace. Robert Berdella hid a gruesome secret: his home was a den of torture where his victims were subjected to unimaginable suffering before he murdered them.</desc>
         <icon src="https://images.pluto.tv/series/6a560e4009ad9261a9207ca4/tile_1784024641716.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="61c49f1495f417000731cef0" start="20261218022238 +0000" stop="20261218060000 +0000">
+    <programme channel="61c49f1495f417000731cef0" start="20261218022238 +0000" stop="20261218031338 +0000">
+        <title>Faces Of Evil</title>
+        <desc>In the late 1980s, the community of Sacramento, California, is shaken by the discovery that a serial killer has been living in their midst. Beneath the grandmotherly exterior of Dorothea Puente, a seemingly kind landlady, lurks a chilling secret.</desc>
+        <icon src="https://images.pluto.tv/series/6a560e4009ad9261a9207ca4/tile_1784024641716.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="61c49f1495f417000731cef0" start="20261218031338 +0000" stop="20261218060000 +0000">
         <title>Inside Crime</title>
         <desc>no info available</desc>
         <icon src="https://images.pluto.tv/channels/61c49f1495f417000731cef0/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
@@ -37940,7 +38115,17 @@ planets</desc>
         <desc>Damien dates the new weather girl.</desc>
         <icon src="https://images.pluto.tv/series/6984c60ff6a1c14c0932cf6a/tile_1770309136226.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="62f53dc6ee9a0400071dc22b" start="20261218020423 +0000" stop="20261218060000 +0000">
+    <programme channel="62f53dc6ee9a0400071dc22b" start="20261218020423 +0000" stop="20261218023301 +0000">
+        <title>Drop The Dead Donkey</title>
+        <desc>Helen is robbed; a friend is offered Henry; Sally returns after a nervous breakdown.</desc>
+        <icon src="https://images.pluto.tv/series/6984c60ff6a1c14c0932cf6a/tile_1770309136226.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="62f53dc6ee9a0400071dc22b" start="20261218023301 +0000" stop="20261218030107 +0000">
+        <title>Drop The Dead Donkey</title>
+        <desc>Gus tries to impress potential investors; a bishop loses his faith.</desc>
+        <icon src="https://images.pluto.tv/series/6984c60ff6a1c14c0932cf6a/tile_1770309136226.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="62f53dc6ee9a0400071dc22b" start="20261218030107 +0000" stop="20261218060000 +0000">
         <title>Pluto TV Sitcoms</title>
         <desc>no info available</desc>
         <icon src="https://images.pluto.tv/channels/62f53dc6ee9a0400071dc22b/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
@@ -37950,7 +38135,12 @@ planets</desc>
         <desc>Detectives stage an elaborate sting in order to catch the killers of store clerk Marie Dupe eight years after her murder.</desc>
         <icon src="https://images.pluto.tv/series/6568726709a8930013782a82/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="6304fb268bd95300072d2198" start="20261218024900 +0000" stop="20261218060000 +0000">
+    <programme channel="6304fb268bd95300072d2198" start="20261218024900 +0000" stop="20261218034300 +0000">
+        <title>Murder Book</title>
+        <desc>Racing legend Mickey Thompson and his wife were shot outside their home in 1988. Twenty years later, detectives finally put the murderer behind bars.</desc>
+        <icon src="https://images.pluto.tv/series/6568726709a8930013782a82/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="6304fb268bd95300072d2198" start="20261218034300 +0000" stop="20261218060000 +0000">
         <title>True Crime UK</title>
         <desc>no info available</desc>
         <icon src="https://images.pluto.tv/channels/6304fb268bd95300072d2198/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
@@ -37960,7 +38150,17 @@ planets</desc>
         <desc>Deputy Payne exposes the jumbled and dysfunctional mind of a habitual alcoholic.</desc>
         <icon src="https://images.pluto.tv/series/67178880e87eac0013a779c6/tile_1785886201288.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="63808dc806aa4700075f319a" start="20261218021347 +0000" stop="20261218060000 +0000">
+    <programme channel="63808dc806aa4700075f319a" start="20261218021347 +0000" stop="20261218024207 +0000">
+        <title>Sheriffs: El Dorado County</title>
+        <desc>Deputy Adams eradicates an indoor and outdoor marijuana grow.</desc>
+        <icon src="https://images.pluto.tv/series/67178880e87eac0013a779c6/tile_1785886201288.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="63808dc806aa4700075f319a" start="20261218024207 +0000" stop="20261218031010 +0000">
+        <title>Sheriffs: El Dorado County</title>
+        <desc>Deputy Braafladt evacuates homeowners during the Sand Fire.</desc>
+        <icon src="https://images.pluto.tv/series/67178880e87eac0013a779c6/tile_1785886201288.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="63808dc806aa4700075f319a" start="20261218031010 +0000" stop="20261218060000 +0000">
         <title>Pluto TV Investigation</title>
         <desc>no info available</desc>
         <icon src="https://images.pluto.tv/channels/63808dc806aa4700075f319a/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
@@ -37970,7 +38170,12 @@ planets</desc>
         <desc>Delia El-Hosayny became the UK’s first female bouncer at 18. She shares stories of brutal fights, proving herself on the doors, and surviving the mental toll of nightclub security. Gritty, honest, and unforgettable.</desc>
         <icon src="https://images.pluto.tv/series/68cc0253e9607ef02323aada/tile_1790724252473.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="639b558c73423d00071ce624" start="20261218021947 +0000" stop="20261218060000 +0000">
+    <programme channel="639b558c73423d00071ce624" start="20261218021947 +0000" stop="20261218033945 +0000">
+        <title>People Are Deep: True Crime</title>
+        <desc>We spoke to investigative journalist Livvy Haydock about how she got into war &amp; crime reporting, the worst things she’s witnessed, and the emotional toll of her work. A powerful look at journalism on the frontlines.</desc>
+        <icon src="https://images.pluto.tv/series/68cc0253e9607ef02323aada/tile_1790724252473.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="639b558c73423d00071ce624" start="20261218033945 +0000" stop="20261218060000 +0000">
         <title>More TV Crime</title>
         <desc>no info available</desc>
         <icon src="https://images.pluto.tv/channels/639b558c73423d00071ce624/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
@@ -37980,7 +38185,12 @@ planets</desc>
         <desc>22-year-old Diana Hanson fails to return home from jogging in Las Vegas. Her worried parents call police but in a devastating turn of events, news of a brutal murder scene emerges.</desc>
         <icon src="https://images.pluto.tv/series/65cb28f770ac440013e10ac9/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="63d91cc58795f30008678e9d" start="20261218024400 +0000" stop="20261218060000 +0000">
+    <programme channel="63d91cc58795f30008678e9d" start="20261218024400 +0000" stop="20261218033600 +0000">
+        <title>Bloodline Detectives</title>
+        <desc>The decomposing body of a little girl is found in the Arizona desert. Detectives are unable to identify her, so the local community lays her to rest with the name 'Little Miss Nobody'.</desc>
+        <icon src="https://images.pluto.tv/series/65cb28f770ac440013e10ac9/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="63d91cc58795f30008678e9d" start="20261218033600 +0000" stop="20261218060000 +0000">
         <title>Bloodline Detectives</title>
         <desc>no info available</desc>
         <icon src="https://images.pluto.tv/channels/63d91cc58795f30008678e9d/featuredImage_1762179945659.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
@@ -37990,7 +38200,12 @@ planets</desc>
         <desc>The tragic murder of Brenda Dupont went unsolved for 28 years until the determined officers involved in the case brought the perpetrator to justice using advanced forensic techniques.</desc>
         <icon src="https://images.pluto.tv/series/6568727809a893001378436e/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="64c37e47dac71b000809abab" start="20261218020700 +0000" stop="20261218060000 +0000">
+    <programme channel="64c37e47dac71b000809abab" start="20261218020700 +0000" stop="20261218030300 +0000">
+        <title>Evidence of Evil</title>
+        <desc>The senseless and cruel murder of Florida waitress Denise O'Neill was eventually solved, following comprehensive forensics and shrewd detective work which saw her killers brought to justice.</desc>
+        <icon src="https://images.pluto.tv/series/6568727809a893001378436e/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="64c37e47dac71b000809abab" start="20261218030300 +0000" stop="20261218060000 +0000">
         <title>Evidence of Evil</title>
         <desc>no info available</desc>
         <icon src="https://images.pluto.tv/channels/64c37e47dac71b000809abab/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
@@ -38000,7 +38215,17 @@ planets</desc>
         <desc>Starvin' Marvin: During a Terrance &amp; Phillip ad-break the boys decide to adopt an Ethiopian child, swayed by the promise of a free digital watch. Mobs of wild turkeys rampage through town! (S1, E08)</desc>
         <icon src="https://images.pluto.tv/series/65006aa83d4f920013b716cd/tile_1790723522334.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="64edf6eaa7ec0d000812f58c" start="20261218021049 +0000" stop="20261218060000 +0000">
+    <programme channel="64edf6eaa7ec0d000812f58c" start="20261218021049 +0000" stop="20261218023649 +0000">
+        <title>South Park: Mr. Hankey the Christmas Poo</title>
+        <desc>Mr Hankey, The Christmas Poo: The Mayor decides to impose a holiday theme which won't offend anybody. Kyle tries to convince everyone that Mr Hankey (a singing Christmas poo) exists. (S1, E09)</desc>
+        <icon src="https://images.pluto.tv/series/65006aa83d4f920013b716cd/tile_1790723522334.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="64edf6eaa7ec0d000812f58c" start="20261218023649 +0000" stop="20261218030249 +0000">
+        <title>South Park: Tom's Rhinoplasty</title>
+        <desc>Tom's Rhinoplasty: The boys become lesbians to impress a new teacher, making Wendy jealous. Also, to his delight, Mr. Garrison's plastic surgery leaves him looking like David Hasselhoff. (S1, E11)</desc>
+        <icon src="https://images.pluto.tv/series/65006aa83d4f920013b716cd/tile_1790723522334.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="64edf6eaa7ec0d000812f58c" start="20261218030249 +0000" stop="20261218060000 +0000">
         <title>South Park</title>
         <desc>no info available</desc>
         <icon src="https://images.pluto.tv/channels/64edf6eaa7ec0d000812f58c/featuredImage_1755153606437.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
@@ -38010,7 +38235,17 @@ planets</desc>
         <desc>Terrence casts for a Spike Lee reality show, and Niles needs help with his race experiment.</desc>
         <icon src="https://images.pluto.tv/series/5cba694c1401697cb393944e/tile_1783068121611.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="65a6a5e90c7ff50008cb9815" start="20261218022328 +0000" stop="20261218060000 +0000">
+    <programme channel="65a6a5e90c7ff50008cb9815" start="20261218022328 +0000" stop="20261218024908 +0000">
+        <title>Crank Yankers: Wanda Sykes &amp; Kevin Nealon</title>
+        <desc>Lou interviews a potential house sitter, and Elmer loses his pacemaker at a bus station.</desc>
+        <icon src="https://images.pluto.tv/series/5cba694c1401697cb393944e/tile_1783068121611.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="65a6a5e90c7ff50008cb9815" start="20261218024908 +0000" stop="20261218031447 +0000">
+        <title>Crank Yankers: Tracy Morgan &amp; Jimmy Kimmel</title>
+        <desc>Special Ed wants to join Alcoholics Anonymous, and Spoonie Luv learns a little about peaches.</desc>
+        <icon src="https://images.pluto.tv/series/5cba694c1401697cb393944e/tile_1783068121611.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="65a6a5e90c7ff50008cb9815" start="20261218031447 +0000" stop="20261218060000 +0000">
         <title>Funny AF</title>
         <desc>no info available</desc>
         <icon src="https://images.pluto.tv/channels/65a6a5e90c7ff50008cb9815/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
@@ -38020,7 +38255,22 @@ planets</desc>
         <desc>The mysteries of men are revealed when Sabrina poses as a boy to figure out how they think.</desc>
         <icon src="https://images.pluto.tv/series/663c83e82833ae0013b37aa0/tile_1792592642462.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="66276091cee0d900085fe053" start="20261218020143 +0000" stop="20261218060000 +0000">
+    <programme channel="66276091cee0d900085fe053" start="20261218020143 +0000" stop="20261218022704 +0000">
+        <title>Sabrina: The Teenage Witch: A River Of Candy Corn Runs Through It</title>
+        <desc>Halloween is a scary night indeed when Sabrina and her aunts try to throw a normal party</desc>
+        <icon src="https://images.pluto.tv/series/663c83e82833ae0013b37aa0/tile_1792592642462.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="66276091cee0d900085fe053" start="20261218022704 +0000" stop="20261218025225 +0000">
+        <title>Sabrina: The Teenage Witch: Inna Gadda Sabrina</title>
+        <desc>A time ball sends the town of Westbridge grooving back to the 1960s.</desc>
+        <icon src="https://images.pluto.tv/series/663c83e82833ae0013b37aa0/tile_1792592642462.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="66276091cee0d900085fe053" start="20261218025225 +0000" stop="20261218031746 +0000">
+        <title>Sabrina: The Teenage Witch: Witch Trash</title>
+        <desc>A family feud erupts when hillbilly cousins (Loni Anderson and Alice Ghostley) arrive from the Other Realm.</desc>
+        <icon src="https://images.pluto.tv/series/663c83e82833ae0013b37aa0/tile_1792592642462.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="66276091cee0d900085fe053" start="20261218031746 +0000" stop="20261218060000 +0000">
         <title>Sabrina The Teenage Witch</title>
         <desc>no info available</desc>
         <icon src="https://images.pluto.tv/channels/66276091cee0d900085fe053/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
@@ -38030,7 +38280,17 @@ planets</desc>
         <desc>Wanda tries to replace Emma's broken bowl. Oscar, Karen and Davis form a secret club.</desc>
         <icon src="https://images.pluto.tv/series/66cd726b8e769100136369dc/tile_1776890176034.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="667d664815f35c00089489bf" start="20261218021130 +0000" stop="20261218060000 +0000">
+    <programme channel="667d664815f35c00089489bf" start="20261218021130 +0000" stop="20261218023754 +0000">
+        <title>Corner Gas</title>
+        <desc>Brent explores alternatives to glasses. Hank's slogans cause trouble for Oscar.</desc>
+        <icon src="https://images.pluto.tv/series/66cd726b8e769100136369dc/tile_1776890176034.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="667d664815f35c00089489bf" start="20261218023754 +0000" stop="20261218030417 +0000">
+        <title>Corner Gas</title>
+        <desc>Brent, Oscar and Davis go on a disastrous camping trip. Hank has a good hair day. Lacey and Wanda swap jobs.</desc>
+        <icon src="https://images.pluto.tv/series/66cd726b8e769100136369dc/tile_1776890176034.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="667d664815f35c00089489bf" start="20261218030417 +0000" stop="20261218060000 +0000">
         <title>Corner Gas</title>
         <desc>no info available</desc>
         <icon src="https://images.pluto.tv/channels/667d664815f35c00089489bf/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
@@ -38040,7 +38300,17 @@ planets</desc>
         <desc>Valentine's Day finds Tamera trying to "steal back" her hot date, and Ray and Lisa wondering if the other person is in love with them.</desc>
         <icon src="https://images.pluto.tv/series/64218874559c07001a5216d6/tile_1796329186076.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="6695294632e25300084bb61b" start="20261218021300 +0000" stop="20261218060000 +0000">
+    <programme channel="6695294632e25300084bb61b" start="20261218021300 +0000" stop="20261218023900 +0000">
+        <title>Sister, Sister: Paper or Plastic?</title>
+        <desc>Tamera crosses the picket lines to work at a supermarket, but soon realizes that being a "scab" isn't all it's cracked up to be.</desc>
+        <icon src="https://images.pluto.tv/series/64218874559c07001a5216d6/tile_1796329186076.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="6695294632e25300084bb61b" start="20261218023900 +0000" stop="20261218030500 +0000">
+        <title>Sister, Sister: The Piano Lesson</title>
+        <desc>Ray learns a "noteworthy" lesson in honesty when he "fibs" and tells a tone-deaf Tamera that she plays the piano well, and she winds up humiliating herself at a piano recital.</desc>
+        <icon src="https://images.pluto.tv/series/64218874559c07001a5216d6/tile_1796329186076.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="6695294632e25300084bb61b" start="20261218030500 +0000" stop="20261218060000 +0000">
         <title>Sister, Sister</title>
         <desc>no info available</desc>
         <icon src="https://images.pluto.tv/channels/6695294632e25300084bb61b/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
@@ -38050,7 +38320,17 @@ planets</desc>
         <desc>On Joan’s (Tracee Ellis Ross) last day in New Orleans volunteering helping the victims of Hurricane Katrina, she meets Aaron (Richard T. Jones), a fellow volunteer who asks her out.</desc>
         <icon src="https://images.pluto.tv/series/64218de1559c07001a5298c7/tile_1796328805727.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="66ba1e4446762a000855cd87" start="20261218022300 +0000" stop="20261218060000 +0000">
+    <programme channel="66ba1e4446762a000855cd87" start="20261218022300 +0000" stop="20261218024800 +0000">
+        <title>Girlfriends: In Too Deep</title>
+        <desc>Joan (Tracee Ellis Ross) returns to work at the J-Spot only to find that William (Reggie Hayes) has put Monica (Keesha Sharp) in charge of managing the bar to get her out of his hair.</desc>
+        <icon src="https://images.pluto.tv/series/64218de1559c07001a5298c7/tile_1796328805727.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="66ba1e4446762a000855cd87" start="20261218024800 +0000" stop="20261218031300 +0000">
+        <title>Girlfriends: Bad Blood</title>
+        <desc>Joan (Tracee Ellis Ross) starts to realize that Maya’s (Golden Brooks) house has become the hang-out spot and that she is no longer the center of the friendship.</desc>
+        <icon src="https://images.pluto.tv/series/64218de1559c07001a5298c7/tile_1796328805727.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="66ba1e4446762a000855cd87" start="20261218031300 +0000" stop="20261218060000 +0000">
         <title>Girlfriends</title>
         <desc>no info available</desc>
         <icon src="https://images.pluto.tv/channels/66ba1e4446762a000855cd87/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
@@ -38060,7 +38340,17 @@ planets</desc>
         <desc>Rory Bremner, Colin Mochrie, Greg Proops, Ryan Stiles and George Wendt are the ad-libbing masterminds.</desc>
         <icon src="https://images.pluto.tv/series/671b5438b99f85001395062a/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="672cb91149c40600081cbee5" start="20261218022217 +0000" stop="20261218060000 +0000">
+    <programme channel="672cb91149c40600081cbee5" start="20261218022217 +0000" stop="20261218025038 +0000">
+        <title>Whose Line Is It Anyway?</title>
+        <desc>Games played: Scenes from a Hat, Song Styles, Dubbing, Sideways Scene, Helping Hands.</desc>
+        <icon src="https://images.pluto.tv/series/671b5438b99f85001395062a/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="672cb91149c40600081cbee5" start="20261218025038 +0000" stop="20261218031905 +0000">
+        <title>Whose Line Is It Anyway?</title>
+        <desc>'Scenes From a Hat'; 'Alphabet'; 'Song Styles'; 'Party Quirks'; 'World's Worst'; 'Bar Scene'; 'Props'.</desc>
+        <icon src="https://images.pluto.tv/series/671b5438b99f85001395062a/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="672cb91149c40600081cbee5" start="20261218031905 +0000" stop="20261218060000 +0000">
         <title>Whose Line Is It Anyway?</title>
         <desc>no info available</desc>
         <icon src="https://images.pluto.tv/channels/672cb91149c40600081cbee5/featuredImage_1772041730489.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
@@ -38070,7 +38360,12 @@ planets</desc>
         <desc>First on the scene of a crashed satellite, Jaime meets an alien princess who claims enemy agents are after her.</desc>
         <icon src="https://images.pluto.tv/series/680bab8730b839eca55aed79/tile_1745595279014.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="677fb08f5b68381e2dbfd5af" start="20261218020800 +0000" stop="20261218060000 +0000">
+    <programme channel="677fb08f5b68381e2dbfd5af" start="20261218020800 +0000" stop="20261218030200 +0000">
+        <title>Bionic Woman</title>
+        <desc>Jaime scuba dives as part of an OSI assignment, but is unaware she carries a device to attract sharks.</desc>
+        <icon src="https://images.pluto.tv/series/680bab8730b839eca55aed79/tile_1745595279014.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="677fb08f5b68381e2dbfd5af" start="20261218030200 +0000" stop="20261218060000 +0000">
         <title>The Bionic Woman</title>
         <desc>no info available</desc>
         <icon src="https://images.pluto.tv/channels/677fb08f5b68381e2dbfd5af/featuredImage_1761664385403.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
@@ -38080,7 +38375,17 @@ planets</desc>
         <desc>When Gabrielle defends a young Israelite named David, her life is threatened until Xena proposes to fight her old friend Goliath in return for freedom from the Philistines.</desc>
         <icon src="https://images.pluto.tv/series/680bab1230b839eca558f98b/tile_1745595162954.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="677fb0b33a225c2d0d8a17be" start="20261218020200 +0000" stop="20261218060000 +0000">
+    <programme channel="677fb0b33a225c2d0d8a17be" start="20261218020200 +0000" stop="20261218025900 +0000">
+        <title>Xena: Warrior Princess</title>
+        <desc>When Orpheus loses the power to subdue the god Bacchus with his music, Xena and Gabrielle risk their lives to end Bacchus' reign of terror.</desc>
+        <icon src="https://images.pluto.tv/series/680bab1230b839eca558f98b/tile_1745595162954.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="677fb0b33a225c2d0d8a17be" start="20261218025900 +0000" stop="20261218035900 +0000">
+        <title>Xena: Warrior Princess</title>
+        <desc>Gabrielle is wooed by her former fiancé, Perdicas, but her future with him is threatened by Xena's old enemy, the avenging female warrior Callisto.</desc>
+        <icon src="https://images.pluto.tv/series/680bab1230b839eca558f98b/tile_1745595162954.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="677fb0b33a225c2d0d8a17be" start="20261218035900 +0000" stop="20261218060000 +0000">
         <title>Xena: Warrior Princess</title>
         <desc>no info available</desc>
         <icon src="https://images.pluto.tv/channels/677fb0b33a225c2d0d8a17be/featuredImage_1761690274400.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
@@ -38090,7 +38395,17 @@ planets</desc>
         <desc>Mechanic Latka Gravas faces deportation unless he marries a U.S. citizen. The taxi gang comes to his rescue by pitching in and hiring a local working girl to be his bride.</desc>
         <icon src="https://images.pluto.tv/series/685e7489cfeec4dc2c6d1926/tile_1751020682857.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="6850408053d981d1fdb01696" start="20261218020825 +0000" stop="20261218060000 +0000">
+    <programme channel="6850408053d981d1fdb01696" start="20261218020825 +0000" stop="20261218023704 +0000">
+        <title>Taxi</title>
+        <desc>John and his new wife, Suzanne, reach a crisis point in their marriage when one of them must drop out of college due to financial woes.</desc>
+        <icon src="https://images.pluto.tv/series/685e7489cfeec4dc2c6d1926/tile_1751020682857.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="6850408053d981d1fdb01696" start="20261218023704 +0000" stop="20261218030542 +0000">
+        <title>Taxi</title>
+        <desc>A Christmas party at the garage is interrupted when Louie, the dispatcher teams up with Alex in a game of high-stakes poker against his cardshark brother Nick.</desc>
+        <icon src="https://images.pluto.tv/series/685e7489cfeec4dc2c6d1926/tile_1751020682857.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="6850408053d981d1fdb01696" start="20261218030542 +0000" stop="20261218060000 +0000">
         <title>Taxi</title>
         <desc>no info available</desc>
         <icon src="https://images.pluto.tv/channels/6850408053d981d1fdb01696/featuredImage_1750164586158.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
@@ -38100,7 +38415,12 @@ planets</desc>
         <desc>Panic and anti-talker sentiments flare after an explosion derails the vote — and rumors blame a talker.</desc>
         <icon src="https://images.pluto.tv/series/6a437780aac2f7c6ece1a128/tile_1782806401656.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="685041d936c9361b1921c26c" start="20261218021432 +0000" stop="20261218060000 +0000">
+    <programme channel="685041d936c9361b1921c26c" start="20261218021432 +0000" stop="20261218030513 +0000">
+        <title>Z Nation: Pacifica</title>
+        <desc>10K and Red attend a ceremony for those lost in Altura. Warren, Doc, Citizen Z and George arrive in Pacifica.</desc>
+        <icon src="https://images.pluto.tv/series/6a437780aac2f7c6ece1a128/tile_1782806401656.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="685041d936c9361b1921c26c" start="20261218030513 +0000" stop="20261218060000 +0000">
         <title>Pluto TV Fantasy &amp; Horror</title>
         <desc>no info available</desc>
         <icon src="https://images.pluto.tv/channels/685041d936c9361b1921c26c/featuredImage_1753696743869.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
@@ -38110,7 +38430,12 @@ planets</desc>
         <desc>Hercules battles a town run by bandits in order to help a farmer reunite with his estranged wife.</desc>
         <icon src="https://images.pluto.tv/series/6904845071d0752d87663021/tile_1761911551380.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="68e38aaf8082ad3760def7bc" start="20261218021000 +0000" stop="20261218060000 +0000">
+    <programme channel="68e38aaf8082ad3760def7bc" start="20261218021000 +0000" stop="20261218030100 +0000">
+        <title>Hercules: The Legendary Journeys</title>
+        <desc>Hercules' mother is a pawn in a deadly plot for revenge by Echidna, whose monster children Hercules has slain.</desc>
+        <icon src="https://images.pluto.tv/series/6904845071d0752d87663021/tile_1761911551380.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="68e38aaf8082ad3760def7bc" start="20261218030100 +0000" stop="20261218060000 +0000">
         <title>Hercules: The Legendary Journeys</title>
         <desc>no info available</desc>
         <icon src="https://images.pluto.tv/channels/68e38aaf8082ad3760def7bc/featuredImage_1770826301055.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
@@ -38120,7 +38445,12 @@ planets</desc>
         <desc>A robot duplicate of Oscar Goldman attempts to destroy Steve while trying to obtain a formula for a new energy source.</desc>
         <icon src="https://images.pluto.tv/series/6904847b71d0752d876711a3/tile_1761908874222.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="68e38b005c876cf730fcbf0f" start="20261218024100 +0000" stop="20261218060000 +0000">
+    <programme channel="68e38b005c876cf730fcbf0f" start="20261218024100 +0000" stop="20261218035000 +0000">
+        <title>The Six Million Dollar Man</title>
+        <desc>Steve's attempts to save a rare cougar place a woman trail-guide (Jess Walton) between him and hunters.</desc>
+        <icon src="https://images.pluto.tv/series/6904847b71d0752d876711a3/tile_1761908874222.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="68e38b005c876cf730fcbf0f" start="20261218035000 +0000" stop="20261218060000 +0000">
         <title>Six Million Dollar Man</title>
         <desc>no info available</desc>
         <icon src="https://images.pluto.tv/channels/68e38b005c876cf730fcbf0f/featuredImage_1761687343834.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
@@ -38130,7 +38460,12 @@ planets</desc>
         <desc>Banner tries to reunite a gifted teen with her mother, who is accused of kidnapping; guest June Allyson.</desc>
         <icon src="https://images.pluto.tv/series/6904843771d0752d8765eb1e/tile_1761903716466.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="68e38b6e20115bbaf9c91083" start="20261218025400 +0000" stop="20261218060000 +0000">
+    <programme channel="68e38b6e20115bbaf9c91083" start="20261218025400 +0000" stop="20261218035400 +0000">
+        <title>The Incredible Hulk</title>
+        <desc>A aging magician (Ray Walston) drafts Banner as his assistant for a benefit; guest Scatman Crothers.</desc>
+        <icon src="https://images.pluto.tv/series/6904843771d0752d8765eb1e/tile_1761903716466.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="68e38b6e20115bbaf9c91083" start="20261218035400 +0000" stop="20261218060000 +0000">
         <title>The Incredible Hulk</title>
         <desc>no info available</desc>
         <icon src="https://images.pluto.tv/channels/68e38b6e20115bbaf9c91083/featuredImage_1786974296658.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
@@ -38140,7 +38475,12 @@ planets</desc>
         <desc>When Sidney and Nigel are about to enter the site of a Bristol lecture, a young author approaches them to follow up immediately on a tip about a map to the lost keys to the druid cult in Stonehenge.</desc>
         <icon src="https://images.pluto.tv/series/616ebb6fa6e392001bc2a716/tile_1785540963362.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="68e3b6112baff9f069d02540" start="20261218021047 +0000" stop="20261218060000 +0000">
+    <programme channel="68e3b6112baff9f069d02540" start="20261218021047 +0000" stop="20261218030347 +0000">
+        <title>Relic Hunter: Buddha's Bowl</title>
+        <desc>Sydney and Nigel head to Nepal to recover Buddha's fabled overflowing alms bowl for villagers who are building a shrine to the original Buddha.</desc>
+        <icon src="https://images.pluto.tv/series/616ebb6fa6e392001bc2a716/tile_1785540963362.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="68e3b6112baff9f069d02540" start="20261218030347 +0000" stop="20261218060000 +0000">
         <title>Relic Hunter</title>
         <desc>no info available</desc>
         <icon src="https://images.pluto.tv/channels/68e3b6112baff9f069d02540/featuredImage_1759760851680.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
@@ -38150,7 +38490,12 @@ planets</desc>
         <desc>The pilgrims find a village cursed with drought by a water monster who demands boy sacrifices. With Monkey’s cloud useless, brave Pigsy volunteers to give his life to save the people.</desc>
         <icon src="https://images.pluto.tv/series/68d68478e466f791b5f86715/tile_1775199601332.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="68e3c18130ee729844af1fca" start="20261218022555 +0000" stop="20261218060000 +0000">
+    <programme channel="68e3c18130ee729844af1fca" start="20261218022555 +0000" stop="20261218031813 +0000">
+        <title>Monkey</title>
+        <desc>Monkey saves a widow, but Pigsy falls in love while she desires Tripitaka. Staying behind, Pigsy’s piggish ways surface. When Monkey returns, Tripitaka and Sandy are already in trouble with the Snake Demon.</desc>
+        <icon src="https://images.pluto.tv/series/68d68478e466f791b5f86715/tile_1775199601332.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="68e3c18130ee729844af1fca" start="20261218031813 +0000" stop="20261218060000 +0000">
         <title>Monkey</title>
         <desc>no info available</desc>
         <icon src="https://images.pluto.tv/channels/68e3c18130ee729844af1fca/featuredImage_1760452404005.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
@@ -38160,7 +38505,12 @@ planets</desc>
         <desc>Assorted enemies pressure Rick and the group, while the survivors sheltering in the prison might reach a breaking point.</desc>
         <icon src="https://images.pluto.tv/series/6a79936e1b0eb41a7ec1173f/tile_1797463389016.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="6a1ea2d1eddc28f7681e518e" start="20261218024900 +0000" stop="20261218060000 +0000">
+    <programme channel="6a1ea2d1eddc28f7681e518e" start="20261218024900 +0000" stop="20261218033800 +0000">
+        <title>The Walking Dead</title>
+        <desc>Following his defeat at Woodbury, the Governor wanders the countryside aimlessly until he encounters a family in need.</desc>
+        <icon src="https://images.pluto.tv/series/6a79936e1b0eb41a7ec1173f/tile_1797463389016.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="6a1ea2d1eddc28f7681e518e" start="20261218033800 +0000" stop="20261218060000 +0000">
         <title>The Walking Dead Universe</title>
         <desc>no info available</desc>
         <icon src="https://images.pluto.tv/channels/6a1ea2d1eddc28f7681e518e/featuredImage_1780491937944.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
@@ -38170,7 +38520,12 @@ planets</desc>
         <desc>In Louisville, Det. Corey Cadwell and his team investigate the murder of a 28-year-old father stabbed to death while working his shift in a smoke shop.</desc>
         <icon src="https://images.pluto.tv/series/6a8477abda71d9a75fe69903/tile_1787066328703.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="6a5e2f0b7ac97ec200c8ab02" start="20261218022424 +0000" stop="20261218060000 +0000">
+    <programme channel="6a5e2f0b7ac97ec200c8ab02" start="20261218022424 +0000" stop="20261218031704 +0000">
+        <title>The First 48</title>
+        <desc>In Louisville, a community is outraged when a married couple is gunned down at home in front of their two young children.</desc>
+        <icon src="https://images.pluto.tv/series/6a8477abda71d9a75fe69903/tile_1787066328703.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="6a5e2f0b7ac97ec200c8ab02" start="20261218031704 +0000" stop="20261218060000 +0000">
         <title>The First 48 &amp; Beyond</title>
         <desc>no info available</desc>
         <icon src="https://images.pluto.tv/channels/6a5e2f0b7ac97ec200c8ab02/featuredImage_1785770426736.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
@@ -39766,17 +40121,57 @@ spirits of the long dead.</desc>
         <desc>no info available</desc>
         <icon src="https://images.pluto.tv/channels/6a19496db1a87d7ce78bd379/featuredImage_1780042171239.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
     </programme>
-    <programme channel="5ddf930548ff9b00090d5686" start="20261218020000 +0000" stop="20261218060000 +0000">
+    <programme channel="5ddf930548ff9b00090d5686" start="20261218013913 +0000" stop="20261218022613 +0000">
+        <title>Anthony Bourdain Parts Unknown</title>
+        <desc>Few countries have a more contentious relationship with the United States than Iran. In this episode we heads to this Shia Muslim nation to explore a country few Americans have visited since the 80s.</desc>
+        <icon src="https://images.pluto.tv/series/5f6b79365fe4c000132c758e/tile_1784574361687.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="5ddf930548ff9b00090d5686" start="20261218022613 +0000" stop="20261218031213 +0000">
+        <title>Anthony Bourdain Parts Unknown</title>
+        <desc>Tony will explore several regions of Colombia from the mountains down to the Caribbean coast to the coca leaf growing inlands formerly controlled by drug cartels.</desc>
+        <icon src="https://images.pluto.tv/series/5f6b79365fe4c000132c758e/tile_1784574361687.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="5ddf930548ff9b00090d5686" start="20261218031213 +0000" stop="20261218060000 +0000">
         <title>Pluto TV Food</title>
         <desc>no info available</desc>
         <icon src="https://images.pluto.tv/channels/5ddf930548ff9b00090d5686/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
     </programme>
-    <programme channel="66f135b45e4a6e0008b80606" start="20261218020000 +0000" stop="20261218060000 +0000">
+    <programme channel="66f135b45e4a6e0008b80606" start="20261218013939 +0000" stop="20261218025049 +0000">
+        <title>Celebrity Antiques Road Trip</title>
+        <desc>Bond girls Honor Blackman and Britt Ekland hit the road in their Aston Martin to relive some 007 classics with Charlie Ross and Charles Hanson. They're out to make a profit as they roar toward an auction in Greenwich, London.</desc>
+        <icon src="https://images.pluto.tv/series/67065c9be87eac0013bcf842/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="66f135b45e4a6e0008b80606" start="20261218025049 +0000" stop="20261218040144 +0000">
+        <title>Celebrity Antiques Road Trip</title>
+        <desc>Father and son team Dan and Peter Snow go head-to-head with Charlie Ross and Charles Hanson on the hunt for the best antique deals as they travel through Hampshire and along the south coast, ending at an auction in Billingshurst, Sussex.</desc>
+        <icon src="https://images.pluto.tv/series/67065c9be87eac0013bcf842/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="66f135b45e4a6e0008b80606" start="20261218040144 +0000" stop="20261218060000 +0000">
         <title>Antiques Road Trip</title>
         <desc>no info available</desc>
         <icon src="https://images.pluto.tv/channels/66f135b45e4a6e0008b80606/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
     </programme>
-    <programme channel="69c6a93486431735d974bc2a" start="20261218020000 +0000" stop="20261218060000 +0000">
+    <programme channel="69c6a93486431735d974bc2a" start="20261218014200 +0000" stop="20261218020711 +0000">
+        <title>Storage Hunters</title>
+        <desc>Scott shoots the moon on a bin that may cost him an arm and a leg. Then, T-Money spies a prize that could send him straight to the top. Plus, Brandon and Jesse lock horns in a do or die bidding war that could send one of them to the retirement home.</desc>
+        <icon src="https://images.pluto.tv/series/69e750488f919a54cf5102e3/tile_1776767049606.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="69c6a93486431735d974bc2a" start="20261218020711 +0000" stop="20261218023224 +0000">
+        <title>Storage Hunters</title>
+        <desc>Our buyer go head-to-head to score an item that appears to be a covered car. But when the tarp is pulled back, will the winner drive away with a pile of cash or a piece of trash?</desc>
+        <icon src="https://images.pluto.tv/series/69e750488f919a54cf5102e3/tile_1776767049606.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="69c6a93486431735d974bc2a" start="20261218023224 +0000" stop="20261218025726 +0000">
+        <title>Storage Hunters</title>
+        <desc>T Money puts his honesty to the test with shocking revelations. Jesse finds a loser bin that could make him a winner. Brandon and Lori think they see treasure in a unlikely place.</desc>
+        <icon src="https://images.pluto.tv/series/69e750488f919a54cf5102e3/tile_1776767049606.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="69c6a93486431735d974bc2a" start="20261218025726 +0000" stop="20261218032238 +0000">
+        <title>Storage Hunters</title>
+        <desc>Bids on a covered car are driven up; Dan dings Jesse for a locker loaded with pricey tools, but the latter bounces back for a big score; and the day's final auction gets everyone intensely involved, perhaps too intensely for one.</desc>
+        <icon src="https://images.pluto.tv/series/69e750488f919a54cf5102e3/tile_1776767049606.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="69c6a93486431735d974bc2a" start="20261218032238 +0000" stop="20261218060000 +0000">
         <title>Deal Masters</title>
         <desc>no info available</desc>
         <icon src="https://images.pluto.tv/channels/69c6a93486431735d974bc2a/featuredImage_1778165757861.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
